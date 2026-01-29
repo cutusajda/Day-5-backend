@@ -45,7 +45,6 @@ app.delete("/notes/:indx",(req,res)=>{
 
 app.patch("/notes/:indx",(req,res)=>{
     notes[req.params.indx].descript = req.body.descript
-
     res.status(200).json({
         message :"we have updates the description"
     })
